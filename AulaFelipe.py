@@ -109,25 +109,25 @@
 
 
 #RELATORIO
-produto = "Notebook"
-quantidade = 10 
-preco_unitario = 3580.75
-custo_total = quantidade * preco_unitario
-lucro_percentual = 0.2375 
-receita_total = (custo_total * lucro_percentual) + custo_total
+# produto = "Notebook"
+# quantidade = 10 
+# preco_unitario = 3580.75
+# custo_total = quantidade * preco_unitario
+# lucro_percentual = 0.2375 
+# receita_total = (custo_total * lucro_percentual) + custo_total
 
-relatorio = (
-    f"Produto: {produto}\n"
-    f"Quantidade vendida: {quantidade}\n"
-    f"Preço Unitário: R$  {preco_unitario:.2f}\n"
-    f"Custo Total: R$ {custo_total:.2f}\n"
-    f"Margem de Lucro: {lucro_percentual:.2%}\n"
-    f"Receita total: R$ {receita_total:.2f}\n"
-)
+# relatorio = (
+#     f"Produto: {produto}\n"
+#     f"Quantidade vendida: {quantidade}\n"
+#     f"Preço Unitário: R$  {preco_unitario:.2f}\n"
+#     f"Custo Total: R$ {custo_total:.2f}\n"
+#     f"Margem de Lucro: {lucro_percentual:.2%}\n"
+#     f"Receita total: R$ {receita_total:.2f}\n"
+# )
 
-linha = "-" * 50 
-print(linha)
-print("RELATÓRIO FINANCEIRO - VENDAS")
-print(linha)
-print(relatorio)
-print(linha)
+# linha = "-" * 50 
+# print(linha)
+# print("RELATÓRIO FINANCEIRO - VENDAS")
+# print(linha)
+# print(relatorio)
+# print(linha)
